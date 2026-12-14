@@ -3,21 +3,38 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:8B5CF6&height=250&section=header&text=NICKDEVELOPERX&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Entrepreneur%20%7C%20Founder&descAlignY=60"/>
+  <img
+    src="https://i.pinimg.com/736x/69/98/a9/6998a909e79d1d6ee9fae1741ba06c30.jpg"
+    width="100%"
+    alt="Nickdeveloperx Banner"
+  />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=Hey!+I'm+Noa.;Welcome+to+my+digital+universe.;Full+Stack+Developer.;Entrepreneur+%26+Founder.;Fintech+%7C+SaaS+%7C+E-commerce.;Currently+building+the+future."/>
+  <h1>𖹭 NICKDEVELOPERX 𖹭</h1>
 
-<br/>
+  <p>Developer · Entrepreneur · Founder</p>
 
-<img src="https://komarev.com/ghpvc/?username=nickdeveloperx&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey!+I'm+Noa.;Welcome+to+my+universe.;Full+Stack+Developer.;Coding+with+Spotify.;Building+the+future."/>
 
-<img src="https://img.shields.io/github/followers/nickdeveloperx?style=for-the-badge&color=8b5cf6&logo=github"/>
+  <br/>
 
-<img src="https://img.shields.io/badge/BASED_IN-PERU-8b5cf6?style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=nickdeveloperx&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS"/>
+
+  <img src="https://img.shields.io/github/followers/nickdeveloperx?style=for-the-badge&color=8b5cf6&logo=github"/>
+
+  <br/><br/>
+
+  <a href="https://discord.com/users/1412200711868911718">
+    <img
+      width="480"
+      src="https://lanyard.cnrad.dev/api/1412200711868911718"
+      alt="Discord and Spotify Presence"
+    />
+  </a>
 
 </div>
 
 ---
+
 
 <!-- ABOUT ME -->
 
